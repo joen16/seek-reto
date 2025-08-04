@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS usuario (
+	id BIGINT AUTO_INCREMENT PRIMARY KEY,
+	username VARCHAR(100) NOT NULL,
+	password VARCHAR(100) NOT NULL 
+);
+
+CREATE TABLE IF NOT EXISTS cliente(
+	id BIGINT AUTO_INCREMENT PRIMARY KEY,
+	nombre VARCHAR(100) NOT NULL,
+	apellido VARCHAR(100) NOT NULL,
+	edad INT NOT NULL,
+	fecha_nacimiento Date NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS estadistica(
+	id BIGINT AUTO_INCREMENT PRIMARY KEY,
+	promedio_edad BIGINT NOT NULL,
+	desviacion_edad decimal(10,2) NOT NULL,
+	fecha_registro  Date NOT NULL
+);

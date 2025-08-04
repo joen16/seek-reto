@@ -1,0 +1,1 @@
+INSERT INTO usuario (username, password) VALUES ('jrojas','$2a$10$GOtT900sCwVNBRQHOPP3b.t2WF8zr8yMMvQLtb9qvr6Ctdlex0Ki6');
